@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:13:33Z",
+ "generated": "2026-12-01T06:29:03Z",
  "latest": {
   "pravo-arkhangelsk|russia/arkhangelsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1596,
     "source_in_scope": 1596
    },
-   "check_id": "ru-pravo-arkhangelsk-20261130T051349Z",
+   "check_id": "ru-pravo-arkhangelsk-20261201T051627Z",
    "commits": null,
    "corpus": "russia/arkhangelsk/acts",
    "error": null,
-   "finished": "2026-11-30T05:14:32Z",
+   "finished": "2026-12-01T05:17:07Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region29: 1596 law-type documents listed (every page read); 1596 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1596 law-type documents in block region29; newest published 2026-11-26",
    "source": "pravo-arkhangelsk",
-   "started": "2026-11-30T05:13:49Z",
+   "started": "2026-12-01T05:16:27Z",
    "unexplained": 0,
    "update": {
     "parts": []
