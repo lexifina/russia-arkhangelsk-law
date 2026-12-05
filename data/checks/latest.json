@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:13:00Z",
+ "generated": "2026-12-05T06:31:19Z",
  "latest": {
   "pravo-arkhangelsk|russia/arkhangelsk/acts": {
    "attempt": 1,
@@ -12,43 +12,105 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1596,
+    "checked": 1619,
     "current": 1596,
     "gone": 0,
     "held": 1596,
     "newest_in_repo": "2026-11-26",
-    "pending": 0,
+    "pending": 23,
     "repo": 1596,
-    "source_in_scope": 1596
+    "source_in_scope": 1619
    },
-   "check_id": "ru-pravo-arkhangelsk-20261204T051445Z",
-   "commits": null,
+   "check_id": "ru-pravo-arkhangelsk-20261205T052536Z",
+   "commits": {
+    "count": 2,
+    "from": "12364badf1e0aa33a979f452182a79a18f07002f",
+    "to": "87c40901c2f4384681b2918db20fcb3af3a352be"
+   },
    "corpus": "russia/arkhangelsk/acts",
    "error": null,
-   "finished": "2026-12-04T05:15:33Z",
+   "finished": "2026-12-05T05:26:33Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region29: 1596 law-type documents listed (every page read); 1596 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region29: 1619 law-type documents listed (every page read); 1596 held here; 23 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "2900202612040001",
+     "2900202612040002",
+     "2900202612040003",
+     "2900202612040004",
+     "2900202612040005",
+     "2900202612040006",
+     "2900202612040007",
+     "2900202612040008",
+     "2900202612040009",
+     "2900202612040010",
+     "2900202612040011",
+     "2900202612040013",
+     "2900202612040014",
+     "2900202612040015",
+     "2900202612040016",
+     "2900202612040017",
+     "2900202612040018",
+     "2900202612040019",
+     "2900202612040020",
+     "2900202612040021",
+     "2900202612040022",
+     "2900202612040023",
+     "2900202612040024"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 11,
+   "requests": 12,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "2900202612040001",
+     "2900202612040002",
+     "2900202612040003",
+     "2900202612040004",
+     "2900202612040005",
+     "2900202612040006",
+     "2900202612040007",
+     "2900202612040008",
+     "2900202612040009",
+     "2900202612040010",
+     "2900202612040011",
+     "2900202612040013",
+     "2900202612040014",
+     "2900202612040015",
+     "2900202612040016",
+     "2900202612040017",
+     "2900202612040018",
+     "2900202612040019",
+     "2900202612040020",
+     "2900202612040021",
+     "2900202612040022",
+     "2900202612040023",
+     "2900202612040024"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1596 law-type documents in block region29; newest published 2026-11-26",
+   "snapshot": "1619 law-type documents in block region29; newest published 2026-12-04",
    "source": "pravo-arkhangelsk",
-   "started": "2026-12-04T05:14:45Z",
+   "started": "2026-12-05T05:25:36Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261205-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +119,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 191,
+    "versions_checked": 192,
     "versions_differ": 0
    }
   }
