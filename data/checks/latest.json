@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:31:19Z",
+ "generated": "2026-12-06T06:19:16Z",
  "latest": {
   "pravo-arkhangelsk|russia/arkhangelsk/acts": {
    "attempt": 1,
@@ -13,53 +13,25 @@
    },
    "census": {
     "checked": 1619,
-    "current": 1596,
+    "current": 1619,
     "gone": 0,
-    "held": 1596,
-    "newest_in_repo": "2026-11-26",
-    "pending": 23,
-    "repo": 1596,
+    "held": 1619,
+    "newest_in_repo": "2026-12-04",
+    "pending": 0,
+    "repo": 1619,
     "source_in_scope": 1619
    },
-   "check_id": "ru-pravo-arkhangelsk-20261205T052536Z",
-   "commits": {
-    "count": 2,
-    "from": "12364badf1e0aa33a979f452182a79a18f07002f",
-    "to": "87c40901c2f4384681b2918db20fcb3af3a352be"
-   },
+   "check_id": "ru-pravo-arkhangelsk-20261206T052354Z",
+   "commits": null,
    "corpus": "russia/arkhangelsk/acts",
    "error": null,
-   "finished": "2026-12-05T05:26:33Z",
+   "finished": "2026-12-06T05:24:37Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region29: 1619 law-type documents listed (every page read); 1596 held here; 23 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region29: 1619 law-type documents listed (every page read); 1619 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2900202612040001",
-     "2900202612040002",
-     "2900202612040003",
-     "2900202612040004",
-     "2900202612040005",
-     "2900202612040006",
-     "2900202612040007",
-     "2900202612040008",
-     "2900202612040009",
-     "2900202612040010",
-     "2900202612040011",
-     "2900202612040013",
-     "2900202612040014",
-     "2900202612040015",
-     "2900202612040016",
-     "2900202612040017",
-     "2900202612040018",
-     "2900202612040019",
-     "2900202612040020",
-     "2900202612040021",
-     "2900202612040022",
-     "2900202612040023",
-     "2900202612040024"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -67,50 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2900202612040001",
-     "2900202612040002",
-     "2900202612040003",
-     "2900202612040004",
-     "2900202612040005",
-     "2900202612040006",
-     "2900202612040007",
-     "2900202612040008",
-     "2900202612040009",
-     "2900202612040010",
-     "2900202612040011",
-     "2900202612040013",
-     "2900202612040014",
-     "2900202612040015",
-     "2900202612040016",
-     "2900202612040017",
-     "2900202612040018",
-     "2900202612040019",
-     "2900202612040020",
-     "2900202612040021",
-     "2900202612040022",
-     "2900202612040023",
-     "2900202612040024"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1619 law-type documents in block region29; newest published 2026-12-04",
    "source": "pravo-arkhangelsk",
-   "started": "2026-12-05T05:25:36Z",
+   "started": "2026-12-06T05:23:54Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261205-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
