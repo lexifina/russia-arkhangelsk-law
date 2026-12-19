@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:40:48Z",
+ "generated": "2026-12-19T15:07:01Z",
  "latest": {
   "pravo-arkhangelsk|russia/arkhangelsk/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-arkhangelsk-20261218T120413Z",
+   "check_id": "ru-pravo-arkhangelsk-20261219T150417Z",
    "commits": null,
    "corpus": "russia/arkhangelsk/acts",
    "error": "RuntimeError: russia-arkhangelsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-18T12:04:14Z",
+   "finished": "2026-12-19T15:04:19Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-arkhangelsk",
-   "started": "2026-12-18T12:04:13Z",
+   "started": "2026-12-19T15:04:17Z",
    "unexplained": 0,
    "verify": null
   }
